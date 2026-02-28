@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Tracker | Shore 3 Residences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+
+    <div class="min-h-screen flex">
+        <nav class="w-64 bg-slate-900 text-white hidden md:block px-6 py-8">
+            <h1 class="text-2xl font-bold mb-10 flex items-center">
+                <i class="fas fa-hammer-war text-blue-400 mr-3"></i>BuildTrack
+            </h1>
+            <ul class="space-y-4">
+                <li class="bg-blue-600 p-3 rounded-lg"><a href="#" class="block"><i class="fas fa-chart-line mr-2"></i> Dashboard</a></li>
+                <li class="p-3 hover:bg-slate-800 rounded-lg transition"><a href="#" class="block"><i class="fas fa-file-invoice-dollar mr-2"></i> Payments</a></li>
+                <li class="p-3 hover:bg-slate-800 rounded-lg transition"><a href="#" class="block"><i class="fas fa-list-check mr-2"></i> Addendums</a></li>
+                <li class="p-3 hover:bg-slate-800 rounded-lg transition"><a href="#" class="block"><i class="fas fa-cog mr-2"></i> Settings</a></li>
+            </ul>
+        </nav>
+
+        <main class="flex-1 p-6 md:p-10">
+            <header class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800">Shore 3 Residences</h2>
+                    <p class="text-gray-500">Unit Renovation Statement of Account</p>
+                </div>
+                <div class="mt-4 md:mt-0 flex space-x-3">
+                    <button class="bg-white border border-gray-300 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-gray-50">Export PDF</button>
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-semibold shadow-lg hover:bg-blue-700">+ Add Payment</button>
+                </div>
+            </header>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-gray-500 text-sm font-medium mb-1">Total Contract Amount</p>
+                    <h3 class="text-2xl font-bold text-gray-900">₱770,002.91</h3>
+                    <div class="mt-2 text-xs text-blue-600 font-semibold bg-blue-50 inline-block px-2 py-1 rounded">Project Total</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-gray-500 text-sm font-medium mb-1">Total Amount Paid</p>
+                    <h3 class="text-2xl font-bold text-green-600">₱515,043.88</h3>
+                    <div class="mt-2 w-full bg-gray-200 rounded-full h-1.5">
+                        <div class="bg-green-500 h-1.5 rounded-full" style="width: 66.9%"></div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-gray-500 text-sm font-medium mb-1">Remaining Balance</p>
+                    <h3 class="text-2xl font-bold text-red-500">₱254,959.03</h3>
+                    <p class="text-xs text-gray-400 mt-2">Due upon project completion</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                <div class="px-6 py-4 border-b border-gray-100 bg-gray-50 flex justify-between items-center">
+                    <h4 class="font-bold text-gray-700">Recent Transactions & Billables</h4>
+                    <span class="text-xs text-gray-500 uppercase tracking-wider font-semibold">Latest Update: March 2026</span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="text-xs font-semibold text-gray-500 uppercase bg-gray-50">
+                                <th class="px-6 py-4">Particulars</th>
+                                <th class="px-6 py-4">Category</th>
+                                <th class="px-6 py-4">Amount</th>
+                                <th class="px-6 py-4">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100 text-sm">
+                            <tr>
+                                <td class="px-6 py-4 font-medium text-gray-900">House Renovation Downpayment</td>
+                                <td class="px-6 py-4 text-gray-500">Main Project</td>
+                                <td class="px-6 py-4">₱283,847.32</td>
+                                <td class="px-6 py-4"><span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs font-bold">PAID</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 font-medium text-gray-900">Billing No. 1</td>
+                                <td class="px-6 py-4 text-gray-500">Main Project</td>
+                                <td class="px-6 py-4">₱94,471.73</td>
+                                <td class="px-6 py-4"><span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs font-bold">PAID</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 font-medium text-gray-900">Billing No. 2</td>
+                                <td class="px-6 py-4 text-gray-500">Main Project</td>
+                                <td class="px-6 py-4">₱116,555.23</td>
+                                <td class="px-6 py-4"><span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs font-bold">PAID</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 font-medium text-gray-900">Additional Works 1.0 (Cabinetry/Lights)</td>
+                                <td class="px-6 py-4 text-gray-500">Addendum</td>
+                                <td class="px-6 py-4">₱50,424.00</td>
+                                <td class="px-6 py-4"><span class="bg-yellow-100 text-yellow-700 px-2 py-1 rounded-full text-xs font-bold">PARTIAL</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 font-medium text-gray-900">Billing No. 3 (Remaining)</td>
+                                <td class="px-6 py-4 text-gray-500">Main Project</td>
+                                <td class="px-6 py-4">₱214,744.03</td>
+                                <td class="px-6 py-4"><span class="bg-red-100 text-red-700 px-2 py-1 rounded-full text-xs font-bold">PENDING</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
